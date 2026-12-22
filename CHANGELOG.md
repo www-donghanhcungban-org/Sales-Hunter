@@ -4,6 +4,10 @@ Mọi thay đổi đáng kể của dự án được ghi tại đây theo [Keep
 
 ## Chưa phát hành
 
+### Cài công cụ quy trình X-Templates 3.48.0
+
+- Thêm `.xtemplates/`, `.claude/` (hook, skill, subagent), `xt.yaml` khai lệnh kiểm thật, `PROGRESS.md`, `CLAUDE.md`; `AGENTS.md` thêm một mục. Chính sách `safe`: người merge mọi PR. Không đổi mã sản phẩm hay CI.
+
 ### Nâng `actions/upload-artifact` 7.0.1 → 7.0.2 (#51)
 
 - `.github/workflows/ci.yml`: bản patch, thử lại khi dịch vụ artifact trả HTTP 429 (tôn trọng `Retry-After`), `@actions/artifact` 6.3.1; không có breaking change ([release v7.0.2](https://github.com/actions/upload-artifact/releases/tag/v7.0.2), tra 2026-11-16). Chỉ CI, không đổi hành vi sản phẩm.
