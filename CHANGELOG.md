@@ -4,6 +4,10 @@ Mọi thay đổi đáng kể của dự án được ghi tại đây theo [Keep
 
 ## Chưa phát hành
 
+### Cài công cụ quy trình X-Templates 3.48.0
+
+- Thêm `.xtemplates/`, `.claude/` (hook, skill, subagent), `xt.yaml` khai lệnh kiểm thật, `PROGRESS.md`, `CLAUDE.md`; `AGENTS.md` thêm một mục. Chính sách `safe`: người merge mọi PR. Không đổi mã sản phẩm hay CI.
+
 ### Nâng `filelock` 4.2.10 → 4.7.0 (#61)
 
 - `uv.lock`: vá các CVE mà `pip-audit` báo (bản vá từ 4.3.0). Phụ thuộc gián tiếp của công cụ phát triển, không đổi hành vi sản phẩm.

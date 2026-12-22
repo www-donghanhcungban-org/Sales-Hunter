@@ -29,3 +29,6 @@ data/raw/
 # Công cụ cục bộ
 .claude/settings.local.json
 .claude/worktrees/
+
+# Công cụ quy trình: trạng thái autopilot cục bộ, settings cá nhân
+.autopilot/
